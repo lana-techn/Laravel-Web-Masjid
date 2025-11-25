@@ -15,6 +15,15 @@ Aplikasi web untuk mengelola kegiatan dan administrasi masjid.
 - Manajemen kategori
 - Sistem autentikasi
 
+## Screenshots
+
+Berikut adalah tampilan aplikasi Laravel Web Masjid:
+
+![Dashboard](assets/dashboard.png)
+![Kegiatan](assets/kegiatan.png)
+![Shodaqoh](assets/shodaqoh.png)
+![Galeri](assets/galeri.png)
+
 ## Teknologi
 
 - **Framework**: Laravel
